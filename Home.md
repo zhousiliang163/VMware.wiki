@@ -10,3 +10,5 @@
   GATEWAR=192.168.116.2       
   ONBOOT=yes        
 ```
+
+* 在终端中输入“service network restart”重启网络服务，然后在终端中“ping www.linuxidc.com”查看返回如下信息即表示成功
